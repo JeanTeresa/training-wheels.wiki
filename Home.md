@@ -1,7 +1,7 @@
 # Heading 1
 
 Here is my instroductory paragraph.
-![image]gato graf.jpeg 
+![image] (https://github.com/JeanTeresa/training-wheels/blob/main/gato%20graf.jpeg)
 
 | col1 | col2 | col3 |
 --- | --- | --- 
