@@ -1,7 +1,7 @@
 # Heading 1
 
-Here is my instroductory paragraph.
-![image] (https://github.com/JeanTeresa/training-wheels/blob/main/gato%20graf.jpeg)
+Welcome to my training wheels wiki! Here is my instroductory paragraph.
+
 
 | col1 | col2 | col3 |
 --- | --- | --- 
@@ -15,6 +15,6 @@ Here is my instroductory paragraph.
 
 ## Heading 2
 
-### Heading 3
+![image](https://github.com/JeanTeresa/training-wheels/blob/main/gato%20graf.jpeg)
 
-Welcome to the training-wheels wiki!
+### Heading 3
