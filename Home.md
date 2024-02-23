@@ -15,6 +15,8 @@ Welcome to my training wheels wiki! Here is my instroductory paragraph.
 
 ## Heading 2
 
+[Contact me by email](mailto:jordan.stanchev@jpdocu.com)
+
 ![image](https://github.com/JeanTeresa/training-wheels/blob/main/gato%20graf.jpeg)
 
 ### Heading 3
