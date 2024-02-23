@@ -1,7 +1,7 @@
 # Heading 1
 
 Here is my instroductory paragraph.
-![image]
+![image]gato graf.jpeg 
 
 | col1 | col2 | col3 |
 --- | --- | --- 
