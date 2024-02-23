@@ -1,6 +1,7 @@
 # Heading 1
 
 Here is my instroductory paragraph.
+![image]
 
 | col1 | col2 | col3 |
 --- | --- | --- 
